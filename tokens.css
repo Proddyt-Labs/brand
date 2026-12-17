@@ -8,7 +8,7 @@
 
   /* cores de marca (fill — iguais nos 2 temas, texto branco por cima) */
   --proddyt: #7C4DFF;
-  --labs: #2F5BFF;
+  --labs: #7C4DFF;
   --studio: #E8462A;
 
   /* tema claro (Papel) */
@@ -18,7 +18,7 @@
   --text: #17161A;
   --muted: #5E5A52;
   --proddyt-text: #6A3DF0;
-  --labs-text: #2F5BFF;
+  --labs-text: #6A3DF0;
   --studio-text: #C7351B;
 
   --radius: 16px;
@@ -37,7 +37,7 @@
     --text: #F2EEFA;
     --muted: #A69FB8;
     --proddyt-text: #A98BF0;
-    --labs-text: #7B98FF;
+    --labs-text: #A98BF0;
     --studio-text: #FF7A5C;
   }
 }
@@ -49,7 +49,7 @@
   --text: #F2EEFA;
   --muted: #A69FB8;
   --proddyt-text: #A98BF0;
-  --labs-text: #7B98FF;
+  --labs-text: #A98BF0;
   --studio-text: #FF7A5C;
 }
 
